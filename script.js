@@ -1,0 +1,1 @@
+let c=Number(localStorage.waterwise||0);function paint(){count.textContent=c;bar.style.width=Math.min(c/8*100,100)+'%'}function add(){c=Math.min(c+1,99);localStorage.waterwise=c;paint()}function reset(){c=0;localStorage.waterwise=0;paint()}paint();
